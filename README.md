@@ -47,6 +47,15 @@ Buka `http://localhost:8000`.
 > keamanan browser (Geolocation API). Reverse geocoding (Nominatim) juga
 > menolak request dari `file://`, jadi gunakan static server / hosting.
 
+### Pengujian
+
+Unit test (arah kiblat, jarak, deklinasi magnetik, jadwal salat, kalender Hijriah)
+memakai test runner bawaan Node.js 20+ tanpa dependensi:
+
+```bash
+node --test tests/
+```
+
 ## 📂 Struktur
 
 ```
@@ -54,9 +63,11 @@ Web AIK/
 ├── index.html    # Halaman utama (SPA — semua layar dalam satu file)
 ├── css/
 │   └── style.css # Tema, komponen, layout responsif (mobile + desktop)
-└── js/
-    ├── data.js   # Data statis: Ka'bah, masjid fallback, hari besar, i18n
-    └── app.js    # Logika: kiblat, waktu salat, kalender, geolokasi, API
+├── js/
+│   ├── data.js   # Data statis: Ka'bah, masjid fallback, hari besar, i18n
+│   └── app.js    # Logika: kiblat, waktu salat, kalender, geolokasi, API
+└── tests/
+    └── app.test.mjs # Unit test perhitungan (node --test)
 ```
 
 ## 🌍 Sumber Data (gratis, tanpa API key)
