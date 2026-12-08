@@ -2412,12 +2412,6 @@ body {
   font-weight: 800;
 }
 
-.team-student-copy small {
-  font-size: 14px;
-  color: var(--text-2);
-  letter-spacing: 0.02em;
-}
-
 body.team-sheet-open {
   overflow: hidden;
 }

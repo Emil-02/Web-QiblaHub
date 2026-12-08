@@ -565,7 +565,6 @@ function renderTeam() {
           <span class="team-student-number">${index + 1}</span>
           <span class="team-student-copy">
             <strong>${student.name}</strong>
-            <small>${student.studentId}</small>
           </span>
         </div>`,
     )

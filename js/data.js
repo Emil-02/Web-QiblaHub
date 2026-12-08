@@ -51,12 +51,12 @@ const DEFAULT_LOCATION = {
 const TEAM_DATA = {
   lecturer: "Dr. ALAMSYAH, S.Pd. I., M.H",
   students: [
-    { name: "Dwi Azzahra Sasqila Fitri", studentId: "105841118724" },
-    { name: "Wuri Satya Natama", studentId: "105841118824" },
-    { name: "Emil Rahmat", studentId: "105841119124" },
-    { name: "Tyara Ayuliansyah", studentId: "105841119524" },
-    { name: "Gefira Nur Fatima", studentId: "105841120124" },
-    { name: "Muh Rafly Aprial Ridho", studentId: "105841120324" },
+    { name: "Dwi Azzahra Sasqila Fitri" },
+    { name: "Wuri Satya Natama" },
+    { name: "Emil Rahmat" },
+    { name: "Tyara Ayuliansyah" },
+    { name: "Gefira Nur Fatima" },
+    { name: "Muh Rafly Aprial Ridho" },
   ],
 };
 
